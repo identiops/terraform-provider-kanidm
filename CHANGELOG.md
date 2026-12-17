@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.4.0] - 2026-12-17
+
+### Miscellaneous Tasks
+
+- [a539e5e](https://forge.41ppl.com/identiops/terraform-provider-kanidm/commit/a539e5ea3e8a693ff50040c64c8aac808002bb81) Add renovate.json5
+- [1992fdf](https://forge.41ppl.com/identiops/terraform-provider-kanidm/commit/1992fdf4d3e21501550c6cd2018e44403e0f951f) Update dependency goreleaser to v2
+- [58429ac](https://forge.41ppl.com/identiops/terraform-provider-kanidm/commit/58429ac0b9622d01aa489454e3dc87788ab7959f) Update dependency golangci-lint to v2
+- [63783d0](https://forge.41ppl.com/identiops/terraform-provider-kanidm/commit/63783d0c6a9ea1f7a9b510880677f1987d767e77) Reindent file
+- [927f7e0](https://forge.41ppl.com/identiops/terraform-provider-kanidm/commit/927f7e007e510bceac03222f3c85036d7742f61a) Update dependencies
+- [592866d](https://forge.41ppl.com/identiops/terraform-provider-kanidm/commit/592866dfc97f393e09d10f1d889eda3d8071a3b2) Update gpg key
+- [757d2a8](https://forge.41ppl.com/identiops/terraform-provider-kanidm/commit/757d2a8c9ff8956040331b7c5e3a584a500639c4) Update dependencies
+
 ## [0.3.1] - 2026-11-17
 
 ### Miscellaneous Tasks

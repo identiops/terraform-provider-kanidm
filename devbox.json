@@ -1,6 +1,6 @@
 {
   "packages": [
-    "go_1_27@latest",
+    "go_1_27@1.27.4",
     "golangci-lint@2.15.0",
     "opentofu@latest",
     "goreleaser@2.20.3",

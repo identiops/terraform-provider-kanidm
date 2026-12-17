@@ -3,7 +3,7 @@
     "go_1_27@latest",
     "golangci-lint@2.15.0",
     "opentofu@latest",
-    "goreleaser@2.20.3",
+    "goreleaser@2.20.6",
     "github:steveyegge/beads"
   ],
   "shell": {

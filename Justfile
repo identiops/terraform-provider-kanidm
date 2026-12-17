@@ -77,6 +77,10 @@ format:
 lint:
     golangci-lint run
 
+# Create a new release
+release-goreleaser:
+    goreleaser release --clean
+
 # Clean build artifacts
 clean:
     #!/usr/bin/env nu

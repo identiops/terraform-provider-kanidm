@@ -2,7 +2,7 @@
   "packages": [
     "go_1_27@latest",
     "golangci-lint@2.15.0",
-    "opentofu@latest",
+    "opentofu@1.13.13",
     "goreleaser@2.20.3",
     "github:steveyegge/beads"
   ],
